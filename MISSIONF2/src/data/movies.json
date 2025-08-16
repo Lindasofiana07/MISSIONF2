@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "title": "Inception",
+    "genre": "Sci‑Fi",
+    "year": 2010,
+    "rating": 8.8,
+    "sales": 829,
+    "categories": ["trending", "topRated"]
+  },
+  {
+    "id": "2",
+    "title": "The Godfather",
+    "genre": "Crime",
+    "year": 1972,
+    "rating": 9.2,
+    "sales": 246,
+    "categories": ["topRated"]
+  },
+  {
+    "id": "3",
+    "title": "Dune: Part Two",
+    "genre": "Adventure",
+    "year": 2024,
+    "rating": 8.6,
+    "sales": 711,
+    "categories": ["newReleases", "trending", "bestSelling"]
+  }
+]
